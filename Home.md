@@ -1,0 +1,1 @@
+Welcome to the wiki for Mr.Wallace Linc Willoughby. For now, Willoughby is Don't Starve Together exclusive. Later on, once as he's been fully developed, singleplayer and Shipwrecked releases will be considered.
